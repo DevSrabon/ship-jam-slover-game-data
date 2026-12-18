@@ -1,0 +1,20 @@
+{
+  "playstore_force_update": false,
+  "latest_version": "1.0.0",
+  "playstore_url": "https://play.google.com/store/apps/details?id=com.shipjam.solver",
+  "rewarded_ads_enabled": true,
+  "rewarded_ad_skip_level_enabled": true,
+  "rewarded_ad_extra_hints": 2,
+  "rewarded_ad_extra_time_seconds": 30,
+  "force_test_ads": false,
+  "interstitial_ads_enabled": true,
+  "interstitial_ad_level_interval": 3,
+  "initial_hint_count": 3,
+  "initial_undo_count": 5,
+  "extra_time_seconds": 30,
+  "timer_blink_threshold_seconds": 10,
+  "bomb_crash_fails_level": true,
+  "randomize_border_theme_per_game": true,
+  "maintenance_mode": false,
+  "maintenance_message": "We are currently performing server maintenance. Please check back shortly!"
+}
